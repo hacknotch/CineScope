@@ -1,0 +1,9 @@
+transformers
+datasets
+torch
+scikit-learn
+streamlit
+pandas
+matplotlib
+seaborn
+tqdm

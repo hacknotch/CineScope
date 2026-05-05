@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+transformers
+torch
+pydantic
+python-multipart
+scikit-learn
+pandas
+slowapi
+httpx
